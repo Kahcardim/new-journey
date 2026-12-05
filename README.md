@@ -126,3 +126,29 @@ O workflow `.github/workflows/deploy-pages.yml` gera uma exportação estática 
 ## Aviso jurídico
 
 Conteúdo, contratos, política de privacidade, modelo de remuneração e fluxos de internação devem ser revisados por profissionais jurídicos e de saúde antes da operação comercial.
+
+## Competências, ferramentas e uso de IA
+
+Revisão documental: **05/12/2026**. Base técnica inspecionada: `276ccb8f9b5cfd47d76a16c94a2b6a499c60c5ea`.
+
+| Dimensão | Participação / evidência |
+| --- | --- |
+| Ferramentas e conhecimentos aplicados | React, TypeScript, Next.js/Vinext, Vite, conteúdo multipágina, acessibilidade, SEO e testes de HTML renderizado. |
+| Kauan Cardim (Haze) | Direção do produto e da jornada de atendimento, definição de escopo, revisão de conteúdo e critérios de qualidade. O registro consultado não separa a autoria de cada decisão ou trecho de código. |
+| IA como assistente de desenvolvimento | Apoio à implementação e à organização de conteúdo, arquitetura e verificações; não há rastreabilidade por linha nem registro completo de prompts no repositório. |
+
+### Rastreabilidade técnica
+
+- [`package.json`](package.json)
+- [`app/`](app/)
+- [`lib/site-config.ts`](lib/site-config.ts)
+- [`tests/rendered-html.test.mjs`](tests/rendered-html.test.mjs)
+- [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)
+
+### Evidência e limites da avaliação
+
+Execução consultada: [GitHub Actions](https://github.com/Kahcardim/new-journey/actions/runs/33519386329), resultado `success` na revisão `276ccb8f9b5c`. Isso vale para os jobs dessa execução; não representa homologação humana ou todos os cenários possíveis.
+
+Esta revisão conferiu documentação, estrutura e configurações; não reexecutou o produto nem atribui percentual humano/IA, horas de trabalho ou domínio autônomo de todas as bibliotecas. Autoria por arquivo, prompts, modelos e versões usados em cada sessão histórica não estão integralmente registrados. Uso de uma ferramenta com assistência não equivale a certificação nela.
+
+**IMPLEMENTADO** requer código identificável; **TESTADO** requer execução identificada; **APROVADO** e **HOMOLOGADO** exigem aceite humano explícito para o escopo correspondente. CI verde não substitui esses aceites.
